@@ -58,14 +58,15 @@ main.page h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.08; letter
 .navbar .nav-link { color: $muted; font-size: 0.9rem; padding: 0.5rem 0.85rem !important; text-decoration: none; }
 .navbar .nav-link:hover, .navbar .nav-link.active { color: $ink; }
 .navbar .nav-link.active { font-weight: 600; }
-.navbar .nav-link[href$="contact.html"], .navbar .nav-link.active[href$="contact.html"] { margin-left: 0.6rem; background: $accent; color: #fff; font-weight: 500; border-radius: $radius-s; }
-.navbar .nav-link[href$="contact.html"]:hover { background: $ink; color: #fff; }
+// Netlify rewrites contact.html to /contact, so match both
+.navbar .nav-link[href*="contact"], .navbar .nav-link.active[href*="contact"] { margin-left: 0.6rem; background: $accent; color: #fff; font-weight: 500; border-radius: $radius-s; }
+.navbar .nav-link[href*="contact"]:hover { background: $ink; color: #fff; }
 @media (max-width: 991.98px) {
   .navbar .navbar-toggler { order: 2; margin: 0; padding-right: 0; }
   .navbar .navbar-collapse { order: 3; padding-top: 0.75rem; }
   .navbar .navbar-nav { align-items: stretch; }
   .navbar .nav-link { padding: 0.7rem 0 !important; font-size: 1rem; }
-  .navbar .nav-link[href$="contact.html"], .navbar .nav-link.active[href$="contact.html"] { margin: 0.5rem 0; text-align: center; }
+  .navbar .nav-link[href*="contact"], .navbar .nav-link.active[href*="contact"] { margin: 0.5rem 0; text-align: center; }
 }
 
 body footer .nav-footer, body .nav-footer { padding: 2.25rem $edges; }
