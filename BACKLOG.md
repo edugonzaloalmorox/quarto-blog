@@ -17,6 +17,7 @@ One list, in priority order. Each task has a check that can be repeated.
 | 11 | SEO: titles, descriptions, canonical URLs, social image, 404 | Present in the rendered HTML | Done |
 | 12 | Validate links, accessibility basics and responsive layouts | Link check passes; no horizontal scroll at 390 px | Done |
 | 13 | Redesign: Inter, neutral surfaces, bordered cards, one accent | Values are in `DESIGN.md`; text contrast is at least 4.5:1 | Done |
+| 14 | Simplify the layout and respond to visitor actions | Hover, services menu, example answer and form topic work in a browser test | Done |
 
 ## Needs the owner
 

@@ -21,6 +21,7 @@ website:
   search: false
   navbar:
     logo: assets/favicon.svg
+    pinned: true
     collapse-below: lg
     right:
       - text: Services
@@ -48,7 +49,9 @@ format:
   html:
     theme: [default, theme/site.scss]
     css: assets/fonts/fonts.css
-    include-after-body: plausible.html
+    include-after-body:
+      - plausible.html
+      - scripts.html
     filters:
       - filters/canonical.lua
 

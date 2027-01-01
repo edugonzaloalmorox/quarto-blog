@@ -36,18 +36,25 @@ $line-height-base: 1.625;
 $gutter: clamp(1.25rem, 4vw, 2rem);
 $wide: 74rem;
 $edges: max(#{$gutter}, calc((100% - #{$wide}) / 2));
-$section: clamp(3.5rem, 8vw, 7rem);
+$section: clamp(3rem, 6.5vw, 6rem);
+$quick: 160ms ease-out;
+
+// Pages cross-fade where the browser supports it
+@view-transition { navigation: auto; }
+::view-transition-group(root) { animation-duration: 180ms; }
 
 h1, h2, h3 { line-height: 1.2; letter-spacing: -0.022em; text-wrap: balance; }
 main h1, main h2, main h3, .quarto-title-banner h1 { opacity: 1; font-weight: 600; }
 main a { text-underline-offset: 0.2em; }
 :focus-visible { outline: 2px solid $accent; outline-offset: 3px; }
 #quarto-content > main.page { padding: 0; margin: 0; }
-main.page [id] { scroll-margin-top: 5rem; }
+main.page .anchorjs-link { display: none; } // Quarto's hidden link icons take up space
+main.page [id] { scroll-margin-top: 6rem; }
 main.page h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.08; letter-spacing: -0.032em; margin: 0; }
 
 // Header and footer ------------------------------------------------------
-#quarto-header > nav.navbar { border-bottom: 1px solid $line; padding: 0.75rem $edges; }
+#quarto-header > nav.navbar { background: rgba(255, 255, 255, 0.9) !important; backdrop-filter: blur(12px); border-bottom: 1px solid transparent; padding: 0.75rem $edges; transition: border-color $quick; }
+#quarto-header.is-scrolled > nav.navbar { border-bottom-color: $line; }
 .navbar > .container-fluid { max-width: none; padding: 0; margin: 0; }
 .navbar .navbar-brand-container { margin: 0; padding: 0; max-width: none; }
 .navbar .navbar-brand { margin: 0; padding: 0; }
@@ -55,7 +62,7 @@ main.page h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.08; letter
 .navbar-title { color: $ink; font-weight: 600; font-size: 1.06rem; letter-spacing: -0.015em; }
 .navbar .navbar-collapse, .navbar .navbar-nav { padding-right: 0; margin-right: 0; }
 .navbar .navbar-nav { align-items: center; gap: 0.25rem; }
-.navbar .nav-link { color: $muted; font-size: 0.9rem; padding: 0.5rem 0.85rem !important; text-decoration: none; }
+.navbar .nav-link { color: $muted; font-size: 0.9rem; padding: 0.5rem 0.85rem !important; text-decoration: none; transition: color $quick, background-color $quick; }
 .navbar .nav-link:hover, .navbar .nav-link.active { color: $ink; }
 .navbar .nav-link.active { font-weight: 600; }
 // Netlify rewrites contact.html to /contact, so match both
@@ -69,7 +76,7 @@ main.page h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); line-height: 1.08; letter
   .navbar .nav-link[href*="contact"], .navbar .nav-link.active[href*="contact"] { margin: 0.5rem 0; text-align: center; }
 }
 
-body footer .nav-footer, body .nav-footer { padding: 2.25rem $edges; }
+.nav-footer { padding: 2.25rem $edges !important; }
 .nav-footer { background: $surface; color: $muted; border-top: 1px solid $line; font-size: 0.875rem; }
 .nav-footer a, .nav-footer .nav-link { color: $muted; text-decoration: none; }
 .nav-footer a:hover { color: $ink; text-decoration: underline; }
@@ -77,8 +84,9 @@ body footer .nav-footer, body .nav-footer { padding: 2.25rem $edges; }
 .nav-footer .nav-footer-center { display: none; }
 
 // Sections ---------------------------------------------------------------
-.section { padding: $section $edges; border-top: 1px solid $line; }
-.section:first-child { border-top: 0; }
+.section { padding: $section $edges; }
+.section + .section:not(.section-alt) { padding-top: 0; }
+.section-alt + .section:not(.section-alt) { padding-top: $section; }
 .section-alt { background: $surface; }
 .section h2 { font-size: clamp(1.75rem, 3.2vw, 2.25rem); margin: 0; padding: 0; border: 0; }
 .section h3 { font-size: 1.125rem; line-height: 1.35; letter-spacing: -0.012em; margin: 0; }
@@ -87,11 +95,10 @@ body footer .nav-footer, body .nav-footer { padding: 2.25rem $edges; }
 .intro { max-width: 44rem; margin-bottom: clamp(2rem, 4vw, 3rem); }
 .intro:last-child { margin-bottom: 0; }
 .intro p { margin-top: 1rem; font-size: 1.1rem; color: $muted; }
-.page-head { background: linear-gradient($tint, #fff); padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.page-head { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
 .page-head .intro p { font-size: 1.2rem; }
-.page-head + .section { border-top: 0; padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 
-.hero { text-align: center; background: linear-gradient($tint, #fff 75%); padding-top: clamp(4rem, 9vw, 7.5rem); }
+.hero { text-align: center; padding-top: clamp(3.5rem, 8vw, 6.5rem); }
 main.page .hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.25rem); max-width: 62rem; margin: 1.75rem auto 0; }
 .hero h1 em { font-style: normal; color: $accent; }
 @media (min-width: 48rem) { .hero h1 em { display: block; } }
@@ -118,15 +125,17 @@ main.page .hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.25rem); max-width: 62rem;
   display: inline-flex; align-items: center; justify-content: center; min-height: 3rem; padding: 0.7rem 1.5rem;
   font-weight: 500; text-decoration: none; cursor: pointer;
   background: $accent; color: #fff; border: 1px solid $accent; border-radius: $radius-s;
+  transition: background-color $quick, border-color $quick, transform $quick;
 }
+.button:active { transform: scale(0.98); }
+.button:disabled { opacity: 0.7; cursor: progress; }
 .button:hover { background: $ink; border-color: $ink; color: #fff; }
 .button-outline { background: #fff; color: $ink; border-color: $line; }
 .button-outline:hover { background: #fff; color: $ink; border-color: $ink; }
 @media (max-width: 30rem) { .actions .button { width: 100%; } }
 
 .pill, .tag { display: inline-flex; align-items: center; border-radius: 99px; }
-.pill { gap: 0.55rem; background: #fff; border: 1px solid $line; padding: 0.35rem 1rem; font-size: 0.875rem; color: $muted; }
-.pill::before { content: ""; width: 0.4rem; height: 0.4rem; border-radius: 50%; background: $accent; }
+.pill { background: $tint; padding: 0.35rem 1rem; font-size: 0.875rem; font-weight: 500; color: $accent; }
 .tag { background: $tint; color: $accent; padding: 0.2rem 0.7rem; font-size: 0.8rem; font-weight: 500; }
 
 .grid-2, .grid-3, .grid-4 { display: grid; gap: 1.25rem; }
@@ -136,13 +145,34 @@ main.page .hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.25rem); max-width: 62rem;
   .grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
-.tile { display: block; margin: 0; background: #fff; border: 1px solid $line; border-radius: $radius-m; padding: clamp(1.25rem, 2.5vw, 1.75rem); }
-.section:not(.section-alt) .tile { background: $surface; }
-.tile h3 + p { margin-top: 0.6rem; color: $muted; font-size: 0.97rem; }
-.tile .tag, .tile .chip { margin-bottom: 1.1rem; }
-a.tile { color: inherit; text-decoration: none; }
-a.tile:hover { border-color: $accent; }
+// Clickable card: always a link
+a.tile { display: block; background: #fff; border: 1px solid $line; border-radius: $radius-m; padding: clamp(1.25rem, 2.5vw, 1.75rem); color: inherit; text-decoration: none; transition: border-color $quick, box-shadow $quick, transform $quick; }
+a.tile h3 { transition: color $quick; }
+a.tile .tag, a.tile .chip { margin-bottom: 1.1rem; }
+a.tile .chip { transition: background-color $quick, color $quick; }
+a.tile:hover, a.tile:focus-visible { border-color: $accent; box-shadow: 0 8px 24px -12px rgba($ink, 0.28); transform: translateY(-2px); }
 a.tile:hover h3 { color: $accent; }
+a.tile:hover .chip { background: $accent; color: #fff; }
+a.tile:active { transform: none; }
+.go { display: inline-block; color: $accent; transition: transform $quick; }
+a:hover .go { transform: translateX(4px); }
+.more { font-weight: 500; text-decoration: none; }
+.more:hover { text-decoration: underline; }
+
+// Plain column for text that is not a link
+.point { border-top: 1px solid $line; padding-top: 1.35rem; }
+.point p, a.tile p { margin-top: 0.6rem; color: $muted; font-size: 0.97rem; }
+.step { display: block; margin-bottom: 0.5rem; color: $accent; font-weight: 600; }
+
+// Services menu
+.jump { position: sticky; top: 4rem; z-index: 5; display: flex; gap: 0.35rem; overflow-x: auto; scrollbar-width: none; padding: 0.7rem $edges; background: rgba(255, 255, 255, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid $line; }
+.jump a { flex: none; padding: 0.4rem 0.9rem; border-radius: 99px; color: $muted; font-size: 0.9rem; font-weight: 500; text-decoration: none; transition: background-color $quick, color $quick; }
+.jump a:hover { color: $ink; }
+.jump a[aria-current] { background: $tint; color: $accent; }
+@media (max-width: 991.98px) { .jump { top: 3.55rem; } }
+main.page .jump ~ .section { scroll-margin-top: 10rem; }
+main.page .jump + .section { scroll-margin-top: 5rem; }
+
 .chip { display: flex; align-items: center; justify-content: center; width: 2.5rem; height: 2.5rem; border-radius: $radius-m; background: $sage; color: $ink; font-size: 1.15rem; font-weight: 600; }
 
 .facts { margin: 0; }
@@ -152,15 +182,43 @@ a.tile:hover h3 { color: $accent; }
 .facts dt { font-weight: 600; color: $ink; }
 .facts dd { margin: 0; }
 @media (max-width: 30rem) { .facts > div { grid-template-columns: 1fr; gap: 0.15rem; } }
-.tile .question { font-size: 1.2rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.015em; color: $ink; padding-bottom: 1.1rem; margin-bottom: 1.1rem; border-bottom: 1px solid $line; }
 
-.tile .answer { font-size: clamp(2.5rem, 5vw, 3.25rem); font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: $accent; margin-bottom: 1.5rem; }
+// Example answer: each part opens to say why it matters
+.record { margin: 0; }
+.answer { font-size: clamp(2.75rem, 6vw, 4rem); font-weight: 600; line-height: 1; letter-spacing: -0.035em; color: $accent; padding-bottom: 1.75rem; }
+.question { font-size: 1.3rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.015em; color: $ink; padding-bottom: 1rem; }
+.record details { border-top: 1px solid $line; margin: 0; }
+.record summary { display: grid; grid-template-columns: 7.5rem 1fr 1rem; gap: 1rem; padding: 0.95rem 0; margin: 0; color: $text; opacity: 1; cursor: pointer; list-style: none; transition: color $quick; }
+.record summary::-webkit-details-marker { display: none; }
+.record summary::after { content: "+"; color: $accent; font-size: 1.25rem; line-height: 1.3; text-align: right; }
+.record details[open] summary::after { content: "–"; }
+.record summary:hover { color: $accent; }
+.record .label { font-weight: 600; color: $ink; }
+.record details p { padding: 0 2rem 1.1rem 8.5rem; color: $muted; }
+@media (max-width: 30rem) {
+  .record summary { grid-template-columns: 1fr 1rem; gap: 0.15rem 1rem; }
+  .record summary span { grid-column: 1; }
+  .record summary::after { grid-column: 2; grid-row: 1; }
+  .record details p { padding-left: 0; }
+}
 
 .enquiry { display: grid; gap: 1.35rem; }
-.enquiry label { display: block; font-weight: 500; font-size: 0.94rem; margin-bottom: 0.4rem; color: $ink; }
-.enquiry label span { font-weight: 400; color: $muted; }
+.enquiry fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
+.enquiry legend, .enquiry label { float: none; display: block; font-weight: 500; font-size: 0.94rem; margin-bottom: 0.4rem; color: $ink; }
+.enquiry legend span, .enquiry label span { font-weight: 400; color: $muted; }
 .enquiry input, .enquiry textarea { width: 100%; font: inherit; color: $text; background: #fff; border: 1px solid #7E8E89; border-radius: $radius-s; padding: 0.7rem 0.85rem; }
-.enquiry textarea { min-height: 10rem; resize: vertical; }
+.enquiry textarea { min-height: 10rem; max-height: 30rem; resize: vertical; field-sizing: content; }
+.enquiry input, .enquiry textarea { transition: border-color $quick, box-shadow $quick; }
+.enquiry input:hover, .enquiry textarea:hover { border-color: $accent; }
+.enquiry input:focus, .enquiry textarea:focus { border-color: $accent; outline: 0; box-shadow: 0 0 0 3px $sage; }
+.enquiry input:user-invalid, .enquiry textarea:user-invalid { border-color: #B3261E; }
+.choices { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.enquiry .choices label { position: relative; margin: 0; }
+.enquiry .choices input { position: absolute; inset: 0; height: 100%; margin: 0; padding: 0; opacity: 0; cursor: pointer; }
+.enquiry .choices span { display: block; padding: 0.45rem 0.95rem; border: 1px solid #7E8E89; border-radius: 99px; color: $text; font-size: 0.9rem; transition: background-color $quick, border-color $quick, color $quick; }
+.enquiry .choices label:hover span { border-color: $accent; color: $accent; }
+.enquiry .choices input:checked + span { background: $accent; border-color: $accent; color: #fff; }
+.enquiry .choices input:focus-visible + span { outline: 2px solid $accent; outline-offset: 2px; }
 .enquiry .note { font-size: 0.875rem; color: $muted; }
 .enquiry button { justify-self: start; }
 
@@ -176,3 +234,11 @@ div.quarto-post .metadata { color: $muted; }
 div.quarto-post img { border-radius: $radius-m; border: 1px solid $line; }
 .sidebar nav[role=doc-toc] ul > li > a { color: $muted; }
 .sidebar nav[role=doc-toc] ul > li > a.active { color: $accent; border-left-color: $accent; }
+
+// Motion preferences ------------------------------------------------------
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+@media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
+  *, ::before, ::after { transition: none !important; animation: none !important; }
+  a.tile:hover, a.tile:focus-visible, .button:active, a:hover .go { transform: none; }
+}

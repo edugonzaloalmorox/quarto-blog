@@ -16,9 +16,17 @@ page-layout: custom
 
 <div class="section split">
 <div><h2>Prefer email?</h2><p>Write to <a href="mailto:eduardogonzaloalmorox@gmail.com">eduardogonzaloalmorox@gmail.com</a>.</p><p>Please don’t send patient data or confidential documents at this stage.</p></div>
-<form class="enquiry tile" name="enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
+<form class="enquiry" name="enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
 <input type="hidden" name="form-name" value="enquiry">
 <p hidden><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<fieldset><legend>What is it about? <span>(optional)</span></legend>
+<div class="choices">
+<label><input type="radio" name="topic" value="Data intelligence" data-topic="data-intelligence"><span>Data intelligence</span></label>
+<label><input type="radio" name="topic" value="Knowledge systems" data-topic="knowledge-systems"><span>Knowledge systems</span></label>
+<label><input type="radio" name="topic" value="Assistants" data-topic="assistants"><span>Assistants</span></label>
+<label><input type="radio" name="topic" value="Fractional engineering" data-topic="fractional"><span>Fractional engineering</span></label>
+<label><input type="radio" name="topic" value="Not sure yet" data-topic="unsure"><span>Not sure yet</span></label>
+</div></fieldset>
 <p><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></p>
 <p><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></p>
 <p><label for="organisation">Organisation <span>(optional)</span></label><input id="organisation" name="organisation" type="text" autocomplete="organization"></p>

@@ -16,7 +16,7 @@ page-layout: custom
 
 <div class="section split">
 <div><h2>Background</h2><p>I trained as an economist, completed a PhD and moved into data science, then AI engineering.</p><p>Economics taught me to ask what a number means before using it. Engineering taught me to build things that other people can run.</p></div>
-<div class="tile">
+<div>
 <dl class="facts">
 <div><dt>Engineering</dt><dd>I design, build and evaluate complete AI products, from data collection to the interface people use.</dd></div>
 <div><dt>Pharma</dt><dd>I work on pharmaceutical intelligence, where information from many sources has to support a commercial or scientific decision.</dd></div>
@@ -26,12 +26,12 @@ page-layout: custom
 </div>
 </div>
 
-<div class="section section-alt">
+<div class="section">
 <div class="intro"><h2>How I work</h2></div>
 <div class="grid-3">
-<div class="tile"><h3>You work with me directly</h3><p>The person who discusses the problem with you is the person who builds the solution.</p></div>
-<div class="tile"><h3>Uncertainty is stated</h3><p>If the data cannot support an answer, the product should say so, and so will I.</p></div>
-<div class="tile"><h3>Simple where possible</h3><p>Sometimes a clear definition or a better query solves the problem, and AI is not needed.</p></div>
+<div class="point"><h3>You work with me directly</h3><p>The person who discusses the problem with you is the person who builds the solution.</p></div>
+<div class="point"><h3>Uncertainty is stated</h3><p>If the data cannot support an answer, the product should say so, and so will I.</p></div>
+<div class="point"><h3>Simple where possible</h3><p>Sometimes a clear definition or a better query solves the problem, and AI is not needed.</p></div>
 </div>
 </div>
 
