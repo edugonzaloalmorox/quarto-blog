@@ -20,6 +20,7 @@ website:
     image: https://edugonalmo.netlify.app/assets/social.png
   search: false
   navbar:
+    logo: assets/favicon.svg
     collapse-below: lg
     right:
       - text: Services

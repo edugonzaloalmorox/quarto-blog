@@ -6,18 +6,16 @@ page-layout: custom
 
 ```{=html}
 <main class="page" id="main">
-<div class="band band-sage page-head">
-<div class="inner">
+<div class="section page-head">
+<div class="intro">
 <h1>Services for teams that decide on evidence</h1>
 <p>Each engagement starts from a decision your team needs to make, and ends with something your team can use.</p>
 </div>
 </div>
 
-<div class="band" id="data-intelligence">
-<div class="inner split">
-<h2>AI-powered data intelligence</h2>
-<div>
-<p>Market, clinical and operational data rarely arrive in one place or one format. Analysts spend their time reconciling sources, and the answer comes after the meeting.</p>
+<div class="section split" id="data-intelligence">
+<div><span class="chip"><i class="bi bi-bar-chart-line" aria-hidden="true"></i></span><h2>AI-powered data intelligence</h2><p>Market, clinical and operational data rarely arrive in one place or one format. Analysts spend their time reconciling sources, and the answer comes after the meeting.</p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>What I do</dt><dd>Connect the sources, agree the definitions with your experts, and build a product that answers the questions your team asks most.</dd></div>
 <div><dt>You get</dt><dd>One place to ask, with every figure traceable to its source.</dd></div>
@@ -25,13 +23,10 @@ page-layout: custom
 </dl>
 </div>
 </div>
-</div>
 
-<div class="band" id="knowledge-systems">
-<div class="inner split">
-<h2>Enterprise knowledge systems</h2>
-<div>
-<p>Years of reports, protocols and analyses are on file, but finding the right one depends on remembering that it exists.</p>
+<div class="section section-alt split" id="knowledge-systems">
+<div><span class="chip"><i class="bi bi-journal-text" aria-hidden="true"></i></span><h2>Enterprise knowledge systems</h2><p>Years of reports, protocols and analyses are on file, but finding the right one depends on remembering that it exists.</p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>What I do</dt><dd>Organise internal documents and data so people can search by meaning, see the original passage and respect existing access rules.</dd></div>
 <div><dt>You get</dt><dd>Less repeated work, and knowledge that stays when people move on.</dd></div>
@@ -39,13 +34,10 @@ page-layout: custom
 </dl>
 </div>
 </div>
-</div>
 
-<div class="band" id="assistants">
-<div class="inner split">
-<h2>Intelligent assistants</h2>
-<div>
-<p>A general-purpose assistant will answer almost anything, including questions it should decline. Specialist work needs one that knows its limits.</p>
+<div class="section split" id="assistants">
+<div><span class="chip"><i class="bi bi-chat-square-text" aria-hidden="true"></i></span><h2>Intelligent assistants</h2><p>A general-purpose assistant will answer almost anything, including questions it should decline. Specialist work needs one that knows its limits.</p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>What I do</dt><dd>Build assistants for a defined task. They work from approved sources, cite them, and ask or abstain when the evidence is thin.</dd></div>
 <div><dt>You get</dt><dd>An assistant tested against real questions from your field, with its error rate known before launch.</dd></div>
@@ -53,13 +45,10 @@ page-layout: custom
 </dl>
 </div>
 </div>
-</div>
 
-<div class="band" id="fractional">
-<div class="inner split">
-<h2>Fractional AI engineering</h2>
-<div>
-<p>You have the data and the domain experts. What is missing is someone senior to choose an approach, build it and say when an idea is not worth pursuing.</p>
+<div class="section section-alt split" id="fractional">
+<div><span class="chip"><i class="bi bi-person-workspace" aria-hidden="true"></i></span><h2>Fractional AI engineering</h2><p>You have the data and the domain experts. What is missing is someone senior to choose an approach, build it and say when an idea is not worth pursuing.</p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>What I do</dt><dd>Join your team part-time to set technical direction, build alongside your people and review suppliers’ work.</dd></div>
 <div><dt>You get</dt><dd>Experienced AI engineering without a full-time hire.</dd></div>
@@ -67,28 +56,21 @@ page-layout: custom
 </dl>
 </div>
 </div>
-</div>
 
-<div class="band">
-<div class="inner split">
-<h2>How a project runs</h2>
-<ol class="steps">
-<li><strong>Define the decision.</strong> We agree who will use the result, what they need to decide and what a good answer looks like.</li>
-<li><strong>Build a small working version.</strong> It uses your real data, so problems with access and quality appear early.</li>
-<li><strong>Measure it.</strong> We test against questions with known answers before extending it.</li>
-<li><strong>Hand it over.</strong> Your team receives the code, the documentation and the tests.</li>
-</ol>
+<div class="section">
+<div class="intro"><h2>How a project runs</h2></div>
+<div class="grid-4">
+<div class="tile"><span class="chip">1</span><h3>Define the decision</h3><p>We agree who will use the result, what they need to decide and what a good answer looks like.</p></div>
+<div class="tile"><span class="chip">2</span><h3>Build a small version</h3><p>It uses your real data, so problems with access and quality appear early.</p></div>
+<div class="tile"><span class="chip">3</span><h3>Measure it</h3><p>We test against questions with known answers before extending it.</p></div>
+<div class="tile"><span class="chip">4</span><h3>Hand it over</h3><p>Your team receives the code, the documentation and the tests.</p></div>
 </div>
 </div>
 
-<div class="band band-sage">
-<div class="inner split">
+<div class="section section-alt cta">
 <h2>Not sure which of these you need?</h2>
-<div>
 <p>Describe the problem, and I will suggest a sensible first step.</p>
 <div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
-</div>
-</div>
 </div>
 </main>
 ```

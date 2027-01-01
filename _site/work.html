@@ -72,6 +72,9 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg navbar-dark ">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/favicon.svg" alt="" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Edu Gonzalo Almorox</span>
     </a>
@@ -118,18 +121,17 @@ ul.task-list li input[type="checkbox"] {
 
 
 <main class="page" id="main">
-<div class="band band-sage page-head">
-<div class="inner">
+<div class="section page-head">
+<div class="intro">
 <h1>Selected work</h1>
 <p>These are my own products and prototypes, not client engagements. They show how I approach scattered data and answers that must be checked.</p>
 </div>
 </div>
 
-<div class="band" id="esde-explorer">
-<div class="inner split">
-<div><h2 class="anchored">ESDE Explorer</h2><p class="soft">Health survey intelligence. In pilot; not yet publicly available.</p></div>
-<div>
-<p>ESDE Explorer lets health economists, researchers and analysts question the Spanish National Health Survey in plain language.</p>
+
+<div class="section split" id="esde-explorer">
+<div><span class="tag">In pilot</span><h2 class="anchored">ESDE Explorer</h2><p>Lets health economists, researchers and analysts question the Spanish National Health Survey in plain language. Not yet publicly available.</p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>Problem</dt><dd>Answering one question from the survey’s raw data can take an analyst hours. They must find the right variables among hundreds, establish who was asked, and apply the survey weights. General AI assistants skip those steps and can invent the figure.</dd></div>
 <div><dt>Approach</dt><dd>The language model interprets the question and proposes an analysis plan. A separate statistical engine does the calculation, so the model never produces a number.</dd></div>
@@ -138,13 +140,10 @@ ul.task-list li input[type="checkbox"] {
 </dl>
 </div>
 </div>
-</div>
 
-<div class="band" id="bikepackscout">
-<div class="inner split">
-<div><h2 class="anchored">BikepackScout</h2><p class="soft">Recommendations from unstructured sources. <a href="https://github.com/edugonzaloalmorox/baikpacking-agent">Code on GitHub</a>.</p></div>
-<div>
-<p>BikepackScout recommends equipment for long-distance cycling events. The subject is far from pharma, but the problem is familiar: useful knowledge spread over many documents, with uneven evidence.</p>
+<div class="section section-alt split" id="bikepackscout">
+<div><span class="tag">Code available</span><h2 class="anchored">BikepackScout</h2><p>Recommends equipment for long-distance cycling events. The subject is far from pharma, but the problem is familiar: useful knowledge spread over many documents, with uneven evidence.</p><p><a href="https://github.com/edugonzaloalmorox/baikpacking-agent">View the BikepackScout code</a></p></div>
+<div class="tile">
 <dl class="facts">
 <div><dt>Problem</dt><dd>Advice is scattered across race articles, rider interviews and equipment lists. Some events are well documented and others hardly at all.</dd></div>
 <div><dt>Approach</dt><dd>The system looks for evidence from the same event first, then from similar ones. The strength of that evidence sets how specific the recommendation may be.</dd></div>
@@ -153,25 +152,16 @@ ul.task-list li input[type="checkbox"] {
 </dl>
 </div>
 </div>
+
+<div class="section split" id="colai-care">
+<div><span class="tag">Prototype, 2023</span><h2 class="anchored">ColAI Care</h2><p><a href="https://github.com/edugonzaloalmorox/colai-care">View the ColAI Care code</a></p></div>
+<div class="tile"><p>Families often have to choose a care home within days. This prototype summarises online reviews from residents and carers, so that the experience of other families is easier to compare.</p></div>
 </div>
 
-<div class="band" id="colai-care">
-<div class="inner split">
-<div><h2 class="anchored">ColAI Care</h2><p class="soft">Early prototype, 2023. <a href="https://github.com/edugonzaloalmorox/colai-care">Code on GitHub</a>.</p></div>
-<div>
-<p>Families often have to choose a care home within days. This prototype summarises online reviews from residents and carers, so that the experience of other families is easier to compare.</p>
-</div>
-</div>
-</div>
-
-<div class="band band-sage">
-<div class="inner split">
+<div class="section section-alt cta">
 <h2 class="anchored">Facing a similar problem?</h2>
-<div>
-<p>I can walk you through either project and what would carry over to your data.</p>
+<p>I can walk you through these projects and what would carry over to your data.</p>
 <div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
-</div>
-</div>
 </div>
 </main>
 

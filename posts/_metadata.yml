@@ -5,7 +5,7 @@
 freeze: true
 
 # Enable banner style title blocks
-title-block-banner: "#C8DED5"
+title-block-banner: "#EAF3EF"
 title-block-banner-color: "#18332E"
 
 comments:

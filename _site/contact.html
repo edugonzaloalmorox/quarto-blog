@@ -72,6 +72,9 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg navbar-dark ">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    <img src="./assets/favicon.svg" alt="" class="navbar-logo">
+    </a>
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">Edu Gonzalo Almorox</span>
     </a>
@@ -117,31 +120,26 @@ ul.task-list li input[type="checkbox"] {
 
 
 <main class="page" id="main">
-<div class="band band-sage page-head">
-<div class="inner">
+<div class="section page-head">
+<div class="intro">
 <h1>Discuss your project</h1>
 <p>Tell me about the decision you need to support and the data you have. I read every enquiry myself.</p>
 </div>
 </div>
 
-<div class="band">
-<div class="inner split">
-<div>
-<h2 class="anchored">Prefer email?</h2>
-<p>Write to <a href="mailto:eduardogonzaloalmorox@gmail.com">eduardogonzaloalmorox@gmail.com</a>.</p>
-<p class="soft">Please don’t send patient data or confidential documents at this stage.</p>
-</div>
-<form class="enquiry" name="enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
+
+<div class="section split">
+<div><h2 class="anchored">Prefer email?</h2><p>Write to <a href="mailto:eduardogonzaloalmorox@gmail.com">eduardogonzaloalmorox@gmail.com</a>.</p><p>Please don’t send patient data or confidential documents at this stage.</p></div>
+<form class="enquiry tile" name="enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
 <input type="hidden" name="form-name" value="enquiry">
 <p hidden=""><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
 <p><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required=""></p>
 <p><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required=""></p>
 <p><label for="organisation">Organisation <span>(optional)</span></label><input id="organisation" name="organisation" type="text" autocomplete="organization"></p>
 <p><label for="message">What would you like to solve?</label><textarea id="message" name="message" required=""></textarea></p>
-<button type="submit">Send enquiry</button>
+<button class="button" type="submit">Send enquiry</button>
 <p class="note">Your details are used only to reply to your enquiry. The form is processed by Netlify, which hosts this site. Email me to have your details deleted.</p>
 </form>
-</div>
 </div>
 </main>
 

@@ -4,7 +4,7 @@ Source of [edugonalmo.netlify.app](https://edugonalmo.netlify.app), built with [
 
 - `index.qmd`, `services.qmd`, `work.qmd`, `about.qmd`, `contact.qmd`: commercial pages
 - `insights.qmd`, `posts/`: articles
-- `theme/site.scss`: design tokens and components
+- `theme/site.scss`: design tokens and components, explained in `DESIGN.md`
 - `_redirects`: old article addresses
 - `BACKLOG.md`: prioritised tasks and open items
 

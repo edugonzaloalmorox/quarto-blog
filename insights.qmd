@@ -1,7 +1,7 @@
 ---
 title: "Insights"
 description: "Articles by Edu Gonzalo Almorox on data, machine learning and the engineering behind them."
-title-block-banner: "#C8DED5"
+title-block-banner: "#EAF3EF"
 title-block-banner-color: "#18332E"
 listing:
   contents: posts

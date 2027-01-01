@@ -6,18 +6,44 @@ page-layout: custom
 
 ```{=html}
 <main class="page" id="main">
-<div class="band band-sage hero">
-<div class="inner">
-<div>
-<h1>From fragmented data to informed decisions.</h1>
+<div class="section hero">
+<span class="pill">For pharma, healthcare and life sciences</span>
+<h1>From fragmented data to <em>informed decisions.</em></h1>
 <p class="lede">I design and build AI-powered products that transform distributed data and knowledge into reliable, actionable intelligence.</p>
-<p class="for">I’m Edu Gonzalo Almorox, an independent AI engineer and economist working with pharma, healthcare and life sciences teams.</p>
+<p class="who">I’m Edu Gonzalo Almorox, an independent AI engineer and economist.</p>
 <div class="actions">
 <a class="button" href="contact.html">Discuss your project</a>
-<a href="work.html">See selected work</a>
+<a class="button button-outline" href="work.html">See selected work</a>
+</div>
+<dl class="promises">
+<div><dt>Traceable</dt><dd>Figures lead back to their source</dd></div>
+<div><dt>Tested</dt><dd>Checked against known answers</dd></div>
+<div><dt>Handed over</dt><dd>With code, documentation and tests</dd></div>
+</dl>
+</div>
+
+<div class="section section-alt">
+<div class="intro"><h2>Problems I help solve</h2></div>
+<div class="grid-3">
+<div class="tile"><h3>The evidence exists, but in too many places</h3><p>Market, clinical and operational data sit in separate systems and formats. Joining them by hand takes longer than the decision allows.</p></div>
+<div class="tile"><h3>Knowledge depends on whom you ask</h3><p>Reports, protocols and past analyses are stored but hard to find, so teams repeat work they have already paid for.</p></div>
+<div class="tile"><h3>The AI pilot works, but nobody trusts it</h3><p>Answers come without sources and errors go unmeasured. In a regulated field, that stops a pilot from becoming a tool.</p></div>
 </div>
 </div>
-<figure class="record">
+
+<div class="section">
+<div class="intro"><h2>Services</h2><p>Each engagement starts from a decision your team needs to make.</p></div>
+<div class="grid-2">
+<a class="tile" href="services.html#data-intelligence"><span class="chip"><i class="bi bi-bar-chart-line" aria-hidden="true"></i></span><h3>AI-powered data intelligence</h3><p>Bring scattered sources together in a product your team can question.</p></a>
+<a class="tile" href="services.html#knowledge-systems"><span class="chip"><i class="bi bi-journal-text" aria-hidden="true"></i></span><h3>Enterprise knowledge systems</h3><p>Make what your organisation already knows easy to find and verify.</p></a>
+<a class="tile" href="services.html#assistants"><span class="chip"><i class="bi bi-chat-square-text" aria-hidden="true"></i></span><h3>Intelligent assistants</h3><p>Support specialist work with answers that show their evidence.</p></a>
+<a class="tile" href="services.html#fractional"><span class="chip"><i class="bi bi-person-workspace" aria-hidden="true"></i></span><h3>Fractional AI engineering</h3><p>Add senior engineering judgement to your team, part-time.</p></a>
+</div>
+</div>
+
+<div class="section section-alt split">
+<div><h2>Answers your team can check</h2><p>Before anyone relies on an answer, they should see where it came from, whom it covers and what it cannot tell them. This example comes from ESDE Explorer, my health survey product.</p></div>
+<figure class="tile">
 <p class="question">What share of adults rate their own health as good or very good?</p>
 <dl class="facts">
 <div><dt>Source</dt><dd>Spanish National Health Survey, 2025 adult file</dd></div>
@@ -25,52 +51,21 @@ page-layout: custom
 <div><dt>Method</dt><dd>Weighted estimate, calculated by a statistical engine and not by the language model</dd></div>
 <div><dt>Limits</dt><dd>Self-reported; describes the population, not causes</dd></div>
 </dl>
-<figcaption>What should accompany an answer before anyone relies on it. Example from ESDE Explorer.</figcaption>
 </figure>
 </div>
-</div>
 
-<div class="band">
-<div class="inner split">
-<h2>Problems I help solve</h2>
-<div class="rows">
-<div><h3>The evidence exists, but in too many places</h3><p>Market, clinical and operational data sit in separate systems and formats. Joining them by hand takes longer than the decision allows.</p></div>
-<div><h3>Knowledge depends on whom you ask</h3><p>Reports, protocols and past analyses are stored but hard to find, so teams repeat work they have already paid for.</p></div>
-<div><h3>The AI pilot works, but nobody trusts it</h3><p>Answers come without sources and errors go unmeasured. In a regulated field, that stops a pilot from becoming a tool.</p></div>
-</div>
+<div class="section">
+<div class="intro"><h2>Selected work</h2></div>
+<div class="grid-2">
+<a class="tile" href="work.html#esde-explorer"><span class="tag">In pilot</span><h3>ESDE Explorer</h3><p>Questions about a national health survey, asked in plain language and answered with traceable statistics.</p></a>
+<a class="tile" href="work.html#bikepackscout"><span class="tag">Code available</span><h3>BikepackScout</h3><p>Advice drawn from scattered articles and rider reports, limited by how strong the evidence is.</p></a>
 </div>
 </div>
 
-<div class="band">
-<div class="inner split">
-<h2>Services</h2>
-<div class="rows">
-<div><h3><a href="services.html#data-intelligence">AI-powered data intelligence</a></h3><p>Bring scattered sources together in a product your team can question.</p></div>
-<div><h3><a href="services.html#knowledge-systems">Enterprise knowledge systems</a></h3><p>Make what your organisation already knows easy to find and verify.</p></div>
-<div><h3><a href="services.html#assistants">Intelligent assistants</a></h3><p>Support specialist work with answers that show their evidence.</p></div>
-<div><h3><a href="services.html#fractional">Fractional AI engineering</a></h3><p>Add senior engineering judgement to your team, part-time.</p></div>
-</div>
-</div>
-</div>
-
-<div class="band">
-<div class="inner split">
-<h2>Selected work</h2>
-<div class="rows">
-<div><h3><a href="work.html#esde-explorer">ESDE Explorer</a></h3><p>Questions about a national health survey, asked in plain language and answered with traceable statistics. In pilot.</p></div>
-<div><h3><a href="work.html#bikepackscout">BikepackScout</a></h3><p>Advice drawn from scattered articles and rider reports, which says how strong its evidence is.</p></div>
-</div>
-</div>
-</div>
-
-<div class="band band-sage">
-<div class="inner split">
+<div class="section section-alt cta">
 <h2>Which decision needs better evidence?</h2>
-<div>
 <p>Tell me what you are trying to decide and where the data sits today. A few sentences are enough to start.</p>
 <div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
-</div>
-</div>
 </div>
 </main>
 ```
