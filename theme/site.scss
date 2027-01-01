@@ -92,7 +92,7 @@ body footer .nav-footer, body .nav-footer { padding: 2.25rem $edges; }
 .page-head + .section { border-top: 0; padding-top: clamp(1.5rem, 3vw, 2.5rem); }
 
 .hero { text-align: center; background: linear-gradient($tint, #fff 75%); padding-top: clamp(4rem, 9vw, 7.5rem); }
-main.page .hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.25rem); max-width: 54rem; margin: 1.75rem auto 0; }
+main.page .hero h1 { font-size: clamp(2.5rem, 6.4vw, 4.25rem); max-width: 62rem; margin: 1.75rem auto 0; }
 .hero h1 em { font-style: normal; color: $accent; }
 @media (min-width: 48rem) { .hero h1 em { display: block; } }
 .hero .lede { max-width: 40rem; margin: 1.75rem auto 0; font-size: clamp(1.1rem, 2vw, 1.25rem); }
@@ -153,6 +153,8 @@ a.tile:hover h3 { color: $accent; }
 .facts dd { margin: 0; }
 @media (max-width: 30rem) { .facts > div { grid-template-columns: 1fr; gap: 0.15rem; } }
 .tile .question { font-size: 1.2rem; font-weight: 600; line-height: 1.35; letter-spacing: -0.015em; color: $ink; padding-bottom: 1.1rem; margin-bottom: 1.1rem; border-bottom: 1px solid $line; }
+
+.tile .answer { font-size: clamp(2.5rem, 5vw, 3.25rem); font-weight: 600; line-height: 1; letter-spacing: -0.03em; color: $accent; margin-bottom: 1.5rem; }
 
 .enquiry { display: grid; gap: 1.35rem; }
 .enquiry label { display: block; font-weight: 500; font-size: 0.94rem; margin-bottom: 0.4rem; color: $ink; }

@@ -49,6 +49,7 @@ Content is at most 74rem wide. Sections have 56 to 112 px of vertical space and 
 | `chip` | Icon or step number at the top of a card |
 | `pill`, `tag` | Audience line in the hero; project status |
 | `split`, `facts` | Heading beside detail; label and description pairs |
+| `question`, `answer` | Example card: the question asked and its headline figure |
 | `cta` | Closing call to action |
 | `enquiry` | Contact form |
 
