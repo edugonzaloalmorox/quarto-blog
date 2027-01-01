@@ -1,14 +1,76 @@
 ---
-title: "Unknown data Pleasures..."
-subtitle: 'Edu Gonzalo Almorox personal blog'
-listing:
-  contents: posts
-  sort: "date desc"
-  type: default
-  categories: true
-  sort-ui: false
-  filter-ui: false
-page-layout: full
-title-block-banner: true
-comments: false
+pagetitle: "AI and data intelligence consulting for pharma and healthcare"
+description: "I design and build AI-powered products that transform distributed data and knowledge into reliable, actionable intelligence for pharma, healthcare and life sciences."
+page-layout: custom
 ---
+
+```{=html}
+<main class="page" id="main">
+<div class="band band-sage hero">
+<div class="inner">
+<div>
+<h1>From fragmented data to informed decisions.</h1>
+<p class="lede">I design and build AI-powered products that transform distributed data and knowledge into reliable, actionable intelligence.</p>
+<p class="for">I’m Edu Gonzalo Almorox, an independent AI engineer and economist working with pharma, healthcare and life sciences teams.</p>
+<div class="actions">
+<a class="button" href="contact.html">Discuss your project</a>
+<a href="work.html">See selected work</a>
+</div>
+</div>
+<figure class="record">
+<p class="question">What share of adults rate their own health as good or very good?</p>
+<dl class="facts">
+<div><dt>Source</dt><dd>Spanish National Health Survey, 2025 adult file</dd></div>
+<div><dt>Population</dt><dd>Everyone who was asked the question, with missing answers reported</dd></div>
+<div><dt>Method</dt><dd>Weighted estimate, calculated by a statistical engine and not by the language model</dd></div>
+<div><dt>Limits</dt><dd>Self-reported; describes the population, not causes</dd></div>
+</dl>
+<figcaption>What should accompany an answer before anyone relies on it. Example from ESDE Explorer.</figcaption>
+</figure>
+</div>
+</div>
+
+<div class="band">
+<div class="inner split">
+<h2>Problems I help solve</h2>
+<div class="rows">
+<div><h3>The evidence exists, but in too many places</h3><p>Market, clinical and operational data sit in separate systems and formats. Joining them by hand takes longer than the decision allows.</p></div>
+<div><h3>Knowledge depends on whom you ask</h3><p>Reports, protocols and past analyses are stored but hard to find, so teams repeat work they have already paid for.</p></div>
+<div><h3>The AI pilot works, but nobody trusts it</h3><p>Answers come without sources and errors go unmeasured. In a regulated field, that stops a pilot from becoming a tool.</p></div>
+</div>
+</div>
+</div>
+
+<div class="band">
+<div class="inner split">
+<h2>Services</h2>
+<div class="rows">
+<div><h3><a href="services.html#data-intelligence">AI-powered data intelligence</a></h3><p>Bring scattered sources together in a product your team can question.</p></div>
+<div><h3><a href="services.html#knowledge-systems">Enterprise knowledge systems</a></h3><p>Make what your organisation already knows easy to find and verify.</p></div>
+<div><h3><a href="services.html#assistants">Intelligent assistants</a></h3><p>Support specialist work with answers that show their evidence.</p></div>
+<div><h3><a href="services.html#fractional">Fractional AI engineering</a></h3><p>Add senior engineering judgement to your team, part-time.</p></div>
+</div>
+</div>
+</div>
+
+<div class="band">
+<div class="inner split">
+<h2>Selected work</h2>
+<div class="rows">
+<div><h3><a href="work.html#esde-explorer">ESDE Explorer</a></h3><p>Questions about a national health survey, asked in plain language and answered with traceable statistics. In pilot.</p></div>
+<div><h3><a href="work.html#bikepackscout">BikepackScout</a></h3><p>Advice drawn from scattered articles and rider reports, which says how strong its evidence is.</p></div>
+</div>
+</div>
+</div>
+
+<div class="band band-sage">
+<div class="inner split">
+<h2>Which decision needs better evidence?</h2>
+<div>
+<p>Tell me what you are trying to decide and where the data sits today. A few sentences are enough to start.</p>
+<div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
+</div>
+</div>
+</div>
+</main>
+```

@@ -1,47 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://edugonalmo.netlify.app/posts/post-with-code/index.html</loc>
-    <lastmod>2023-09-26T19:44:10.585Z</lastmod>
+    <loc>https://edugonalmo.netlify.app/about.html</loc>
+    <lastmod>2027-01-01T20:36:52.203Z</lastmod>
   </url>
   <url>
-    <loc>https://edugonalmo.netlify.app/posts/2023_09_10_atom_files/index.html</loc>
-    <lastmod>2023-09-14T08:12:33.031Z</lastmod>
+    <loc>https://edugonalmo.netlify.app/contact.html</loc>
+    <lastmod>2027-01-01T20:36:52.448Z</lastmod>
   </url>
   <url>
     <loc>https://edugonalmo.netlify.app/index.html</loc>
-    <lastmod>2023-12-12T11:12:03.970Z</lastmod>
+    <lastmod>2027-01-01T20:36:52.692Z</lastmod>
   </url>
   <url>
-    <loc>https://edugonalmo.netlify.app/about.html</loc>
-    <lastmod>2023-09-26T19:53:31.443Z</lastmod>
+    <loc>https://edugonalmo.netlify.app/insights.html</loc>
+    <lastmod>2027-01-01T20:36:53.317Z</lastmod>
   </url>
   <url>
     <loc>https://edugonalmo.netlify.app/posts/2023_09_13_extract_info_from_atom_files/index.html</loc>
-    <lastmod>2023-12-12T09:59:02.809Z</lastmod>
-  </url>
-  <url>
-    <loc>https://edugonalmo.netlify.app/posts/2023_09_28_deploy_lambda_with_docker/index.html</loc>
-    <lastmod>2023-09-26T20:02:24.276Z</lastmod>
-  </url>
-  <url>
-    <loc>https://edugonalmo.netlify.app/posts/2023_10_12_use_ml_to_locate_data/index.html</loc>
-    <lastmod>2023-10-17T08:31:04.421Z</lastmod>
+    <lastmod>2027-01-01T20:36:54.874Z</lastmod>
   </url>
   <url>
     <loc>https://edugonalmo.netlify.app/posts/2023_10_17_use_ml_to_locate_data/index.html</loc>
-    <lastmod>2023-12-12T10:23:22.652Z</lastmod>
-  </url>
-  <url>
-    <loc>https://edugonalmo.netlify.app/posts/2023_12_04_a_year_in_ultracycling/index.html</loc>
-    <lastmod>2023-12-11T19:33:20.127Z</lastmod>
-  </url>
-  <url>
-    <loc>https://edugonalmo.netlify.app/posts/2023_12_13_a_year_in_ultracycling/index.html</loc>
-    <lastmod>2023-12-12T10:12:53.646Z</lastmod>
+    <lastmod>2027-01-01T20:36:56.093Z</lastmod>
   </url>
   <url>
     <loc>https://edugonalmo.netlify.app/posts/2023_12_12_a_year_in_ultracycling/index.html</loc>
-    <lastmod>2023-12-12T11:12:03.522Z</lastmod>
+    <lastmod>2027-01-01T20:36:57.362Z</lastmod>
+  </url>
+  <url>
+    <loc>https://edugonalmo.netlify.app/posts/post-with-code/index.html</loc>
+    <lastmod>2027-01-01T20:36:58.419Z</lastmod>
+  </url>
+  <url>
+    <loc>https://edugonalmo.netlify.app/services.html</loc>
+    <lastmod>2027-01-01T20:36:58.665Z</lastmod>
+  </url>
+  <url>
+    <loc>https://edugonalmo.netlify.app/thanks.html</loc>
+    <lastmod>2027-01-01T20:36:58.917Z</lastmod>
+  </url>
+  <url>
+    <loc>https://edugonalmo.netlify.app/work.html</loc>
+    <lastmod>2027-01-01T20:36:59.151Z</lastmod>
   </url>
 </urlset>

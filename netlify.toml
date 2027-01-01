@@ -1,0 +1,3 @@
+# The site is rendered locally and _site is committed; Netlify only publishes it.
+[build]
+  publish = "_site"

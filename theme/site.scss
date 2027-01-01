@@ -1,0 +1,142 @@
+/*-- scss:defaults --*/
+// Tokens. Change brand values here and nowhere else.
+$sage:      #C8DED5;
+$sage-pale: #EDF4F1;
+$ink:       #18332E;
+$ink-soft:  #48605A;
+$rule:      #C3D0CB;
+
+$body-bg: #ffffff;
+$body-color: $ink;
+$primary: $ink;
+$link-color: $ink;
+$navbar-bg: #ffffff;
+$navbar-fg: $ink;
+$navbar-hl: $ink;
+$footer-bg: $ink;
+$footer-fg: $sage;
+$code-color: $ink;
+$code-bg: $sage-pale;
+$border-radius: 2px;
+
+$font-family-sans-serif: "Atkinson Hyperlegible", -apple-system, "Segoe UI", Arial, sans-serif;
+$headings-font-family: "Newsreader", Georgia, "Times New Roman", serif;
+$headings-font-weight: 500;
+$headings-color: $ink;
+$font-size-root: 17px;
+$line-height-base: 1.6;
+
+/*-- scss:rules --*/
+$gutter: clamp(1.25rem, 5vw, 4rem);
+$wide: 76rem;
+
+h1, h2, h3 { line-height: 1.15; letter-spacing: -0.012em; text-wrap: balance; }
+main h1, main h2, main h3, .quarto-title-banner h1 { opacity: 1; font-weight: 500; }
+#quarto-content > main.page { padding: 0; margin: 0; }
+main a { text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+main a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid $ink; outline-offset: 3px; }
+
+// Header and footer ------------------------------------------------------
+$edges: max(#{$gutter}, calc((100% - #{$wide}) / 2));
+#quarto-header > nav.navbar { border-bottom: 1px solid $rule; padding: 0.7rem $edges; }
+.navbar > .container-fluid { max-width: none; padding: 0; margin: 0; }
+.navbar-brand, .navbar-title { font-family: $headings-font-family; font-weight: 500; font-size: 1.25rem; }
+.navbar .nav-link { padding: 0.5rem 0.9rem !important; text-decoration: none; }
+.navbar .nav-link:hover, .navbar .nav-link.active { text-decoration: underline; text-underline-offset: 0.35em; }
+.navbar .nav-link[href$="contact.html"] { border: 1px solid $ink; }
+.navbar .nav-link[href$="contact.html"]:hover { background: $ink; color: #fff; text-decoration: none; }
+.navbar .navbar-brand-container { margin: 0; padding: 0; max-width: none; }
+.navbar .navbar-brand { margin: 0; padding-left: 0; }
+.navbar .navbar-collapse, .navbar .navbar-nav { padding-right: 0; margin-right: 0; }
+@media (max-width: 991.98px) { .navbar .navbar-toggler { order: 2; margin: 0; padding-right: 0; } .navbar .navbar-collapse { order: 3; padding-top: 0.5rem; } .navbar .nav-link[href$="contact.html"] { display: inline-block; margin: 0.5rem 0; } }
+
+.nav-footer { background: $ink; color: $sage; border: 0; font-size: 0.94rem; }
+body footer .nav-footer, body .nav-footer { padding: 2.5rem $edges; }
+.nav-footer a, .nav-footer .nav-link { color: $sage; text-decoration: underline; text-underline-offset: 0.2em; }
+.nav-footer a:hover { color: #fff; }
+.nav-footer .nav-footer-left { flex: 2 1 0; }
+.nav-footer .nav-footer-center { display: none; }
+
+// Page building blocks ---------------------------------------------------
+.band { padding: clamp(3.5rem, 8vw, 6.5rem) $gutter; }
+.band > .inner { max-width: $wide; margin: 0 auto; }
+.band + .band:not(.band-sage) > .inner { border-top: 1px solid $rule; padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.band + .band:not(.band-sage) { padding-top: 0; }
+.band-sage + .band:not(.band-sage) { padding-top: clamp(3.5rem, 8vw, 6.5rem); }
+.band-sage + .band:not(.band-sage) > .inner { border-top: 0; padding-top: 0; }
+.band-sage { background: $sage; }
+.band h2 { font-size: clamp(1.75rem, 3.2vw, 2.5rem); margin: 0 0 1.25rem; padding: 0; border: 0; }
+.band h3 { font-size: 1.45rem; margin: 0 0 0.6rem; }
+.band p { max-width: 62ch; }
+.band p:last-child { margin-bottom: 0; }
+.soft { color: $ink-soft; }
+
+[id] { scroll-margin-top: 5rem; }
+
+// Heading on the left, content on the right
+.split { display: grid; gap: 2rem clamp(2rem, 6vw, 6rem); }
+@media (min-width: 62rem) { .split { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); } }
+
+.page-head h1 { font-size: clamp(2.3rem, 5vw, 3.9rem); margin: 0 0 1.25rem; max-width: 18ch; }
+.page-head p { font-size: 1.2rem; max-width: 54ch; }
+
+.hero .inner { display: grid; gap: 3rem clamp(2rem, 6vw, 5rem); align-items: end; }
+@media (min-width: 62rem) { .hero .inner { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
+.hero h1 { font-size: clamp(2.7rem, 6.2vw, 5rem); line-height: 1.02; letter-spacing: -0.025em; margin: 0 0 1.75rem; max-width: 15ch; }
+.hero .lede { font-size: 1.25rem; line-height: 1.5; max-width: 42ch; }
+.hero .for { max-width: 44ch; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 1rem 1.75rem; align-items: center; margin-top: 2rem; }
+.button, .band button {
+  display: inline-block; background: $ink; color: #fff; border: 1px solid $ink; border-radius: $border-radius;
+  padding: 0.85rem 1.5rem; font-weight: 700; text-decoration: none; cursor: pointer;
+}
+.button:hover, .band button:hover { background: #fff; color: $ink; }
+
+// Record: how an answer is documented
+.record { background: #fff; padding: 1.75rem; margin: 0; }
+.record figcaption { color: $ink-soft; font-size: 0.9rem; margin: 1.25rem 0 0; }
+.record .question { font-family: $headings-font-family; font-size: 1.4rem; line-height: 1.25; margin: 0 0 1.25rem; }
+.facts { margin: 0; }
+.facts > div { display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem; padding: 0.7rem 0; border-top: 1px solid $rule; }
+.facts dt { font-weight: 700; }
+.facts dd { margin: 0; }
+@media (max-width: 30rem) { .facts > div { grid-template-columns: 1fr; gap: 0.1rem; } }
+
+// Ruled list: services, problems, projects
+.rows > * { padding: 1.75rem 0; border-top: 1px solid $rule; }
+.rows > *:first-child { padding-top: 0; border-top: 0; }
+.rows > *:last-child { padding-bottom: 0; }
+.rows h3 a { text-decoration: none; }
+.rows h3 a:hover { text-decoration: underline; }
+ol.steps { padding-left: 1.4rem; margin: 0; }
+ol.steps li { padding: 0 0 1.25rem 0.5rem; max-width: 60ch; }
+ol.steps li::marker { font-family: $headings-font-family; }
+
+// Form
+.enquiry { display: grid; gap: 1.5rem; max-width: 40rem; }
+.enquiry p { margin: 0; }
+.enquiry label { display: block; font-weight: 700; margin-bottom: 0.4rem; }
+.enquiry label span { font-weight: 400; color: $ink-soft; }
+.enquiry input, .enquiry textarea {
+  width: 100%; font: inherit; color: $ink; background: #fff;
+  border: 1px solid $ink-soft; border-radius: $border-radius; padding: 0.75rem 0.85rem;
+}
+.enquiry textarea { min-height: 11rem; resize: vertical; }
+.enquiry .note { font-size: 0.92rem; color: $ink-soft; }
+.enquiry button { justify-self: start; }
+
+// Insights ---------------------------------------------------------------
+.quarto-title-banner { padding: clamp(2rem, 5vw, 3.5rem) 0; }
+.quarto-title-banner .title { font-size: clamp(2rem, 4.5vw, 3.2rem); }
+.quarto-title-banner .quarto-category { border-color: $ink; }
+.quarto-listing { padding-top: 1rem; }
+div.quarto-post { border-bottom: 1px solid $rule; padding: 1.75rem 0; }
+div.quarto-post .listing-title { font-size: 1.5rem; }
+div.quarto-post a { color: $ink; }
+div.quarto-post .metadata { color: $ink-soft; }
+div.quarto-post img { border-radius: $border-radius; }
+.listing-category, .quarto-listing-category .category { color: $ink-soft; border-color: $rule; }
+.sidebar nav[role=doc-toc] ul > li > a.active { color: $ink; border-left-color: $ink; }
+.sidebar nav[role=doc-toc] ul > li > a { color: $ink-soft; }

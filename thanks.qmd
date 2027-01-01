@@ -1,0 +1,17 @@
+---
+pagetitle: "Enquiry sent | Edu Gonzalo Almorox"
+description: "Your enquiry has been sent."
+page-layout: custom
+header-includes: '<meta name="robots" content="noindex">'
+---
+
+```{=html}
+<main class="page" id="main">
+<div class="band band-sage page-head">
+<div class="inner">
+<h1>Thank you. Your enquiry has been sent.</h1>
+<p>I will reply to the email address you gave. In the meantime, you can read about my <a href="work.html">selected work</a>.</p>
+</div>
+</div>
+</main>
+```

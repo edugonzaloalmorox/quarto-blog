@@ -1,36 +1,55 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "posts/**/*.qmd"
+  resources:
+    - _redirects
+    - assets
 
 website:
-  title: "Unknown data pleasures"
+  title: "Edu Gonzalo Almorox"
+  description: "AI and data intelligence consulting for pharma, healthcare and life sciences."
   site-url: 'https://edugonalmo.netlify.app'
-  repo-url: 'https://github.com/edugonzaloalmorox/quarto-blog'
+  favicon: assets/favicon.svg
+  open-graph:
+    image: https://edugonalmo.netlify.app/assets/social.png
+    locale: en_GB
+  twitter-card:
+    card-style: summary_large_image
+    image: https://edugonalmo.netlify.app/assets/social.png
+  search: false
   navbar:
-    background: "#eeeeee"
+    collapse-below: lg
     right:
-      - icon: person-circle
-        aria-label: website
+      - text: Services
+        href: services.qmd
+      - text: Selected work
+        href: work.qmd
+      - text: About
         href: about.qmd
-      - icon: github
-        aria-label: github
-        href: https://github.com/edugonzaloalmorox
-      - icon: twitter
-        aria-label: twitter
-        href: https://twitter.com/EdudinGonzalo
-      - icon: linkedin
-        aria-label: linkedin
+      - text: Insights
+        href: insights.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    left: |
+      Edu Gonzalo Almorox. AI and data intelligence consulting. Madrid, Spain.
+    right:
+      - text: Email
+        href: mailto:eduardogonzaloalmorox@gmail.com
+      - text: LinkedIn
         href: https://www.linkedin.com/in/eduardo-gonzalo-almorox-phd-5b8b4955/
-      
+      - text: GitHub
+        href: https://github.com/edugonzaloalmorox
+
 format:
   html:
-    theme: ember.scss
-    css: styles.css
+    theme: [default, theme/site.scss]
+    css: assets/fonts/fonts.css
     include-after-body: plausible.html
-    
+    filters:
+      - filters/canonical.lua
 
+lang: en-GB
 editor: visual
-
-comments:
-  giscus:
-    repo: edugonzaloalmorox/quarto-blog
-

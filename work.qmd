@@ -1,0 +1,65 @@
+---
+pagetitle: "Selected work | Edu Gonzalo Almorox"
+description: "Projects by Edu Gonzalo Almorox that turn survey microdata, articles and reviews into answers people can check, including ESDE Explorer and BikepackScout."
+page-layout: custom
+---
+
+```{=html}
+<main class="page" id="main">
+<div class="band band-sage page-head">
+<div class="inner">
+<h1>Selected work</h1>
+<p>These are my own products and prototypes, not client engagements. They show how I approach scattered data and answers that must be checked.</p>
+</div>
+</div>
+
+<div class="band" id="esde-explorer">
+<div class="inner split">
+<div><h2>ESDE Explorer</h2><p class="soft">Health survey intelligence. In pilot; not yet publicly available.</p></div>
+<div>
+<p>ESDE Explorer lets health economists, researchers and analysts question the Spanish National Health Survey in plain language.</p>
+<dl class="facts">
+<div><dt>Problem</dt><dd>Answering one question from the survey’s raw data can take an analyst hours. They must find the right variables among hundreds, establish who was asked, and apply the survey weights. General AI assistants skip those steps and can invent the figure.</dd></div>
+<div><dt>Approach</dt><dd>The language model interprets the question and proposes an analysis plan. A separate statistical engine does the calculation, so the model never produces a number.</dd></div>
+<div><dt>Evidence</dt><dd>Estimates have been checked against ten tables published by Spain’s statistics institute, and a fixed set of 40 questions tracks how well the whole system performs.</dd></div>
+<div><dt>Status</dt><dd>The calculations work. Interpreting more complex questions is the current focus, and the product is not ready for production use.</dd></div>
+</dl>
+</div>
+</div>
+</div>
+
+<div class="band" id="bikepackscout">
+<div class="inner split">
+<div><h2>BikepackScout</h2><p class="soft">Recommendations from unstructured sources. <a href="https://github.com/edugonzaloalmorox/baikpacking-agent">Code on GitHub</a>.</p></div>
+<div>
+<p>BikepackScout recommends equipment for long-distance cycling events. The subject is far from pharma, but the problem is familiar: useful knowledge spread over many documents, with uneven evidence.</p>
+<dl class="facts">
+<div><dt>Problem</dt><dd>Advice is scattered across race articles, rider interviews and equipment lists. Some events are well documented and others hardly at all.</dd></div>
+<div><dt>Approach</dt><dd>The system looks for evidence from the same event first, then from similar ones. The strength of that evidence sets how specific the recommendation may be.</dd></div>
+<div><dt>Evidence</dt><dd>User feedback and recorded answers feed a separate review process, kept apart from the live service.</dd></div>
+<div><dt>Scope</dt><dd>I built it end to end: data collection, search, recommendation, interface and cloud deployment.</dd></div>
+</dl>
+</div>
+</div>
+</div>
+
+<div class="band" id="colai-care">
+<div class="inner split">
+<div><h2>ColAI Care</h2><p class="soft">Early prototype, 2023. <a href="https://github.com/edugonzaloalmorox/colai-care">Code on GitHub</a>.</p></div>
+<div>
+<p>Families often have to choose a care home within days. This prototype summarises online reviews from residents and carers, so that the experience of other families is easier to compare.</p>
+</div>
+</div>
+</div>
+
+<div class="band band-sage">
+<div class="inner split">
+<h2>Facing a similar problem?</h2>
+<div>
+<p>I can walk you through either project and what would carry over to your data.</p>
+<div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
+</div>
+</div>
+</div>
+</main>
+```

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en-GB" xml:lang="en-GB"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.3.353">
@@ -9,7 +9,7 @@
 <meta name="author" content="Edu Gonzalo-Almorox">
 <meta name="dcterms.date" content="2023-06-09">
 
-<title>Unknown data pleasures - Setting up an AWS environment on Mac</title>
+<title>Edu Gonzalo Almorox - Setting up an AWS environment on Mac</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -27,11 +27,8 @@ ul.task-list li input[type="checkbox"] {
 
 <script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
 <script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<link href="../../assets/favicon.svg" rel="icon" type="image/svg+xml">
 <script src="../../site_libs/clipboard/clipboard.min.js"></script>
-<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="../../site_libs/quarto-search/fuse.min.js"></script>
-<script src="../../site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="../../">
 <script src="../../site_libs/quarto-html/quarto.js"></script>
 <script src="../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
@@ -42,12 +39,6 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="../../site_libs/bootstrap/bootstrap.min.css" rel="stylesheet" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
-  "location": "navbar",
-  "copy-button": false,
-  "collapse-after": 3,
-  "panel-placement": "end",
-  "type": "overlay",
-  "limit": 20,
   "language": {
     "search-no-results-text": "No results",
     "search-matching-documents-text": "matching documents",
@@ -60,9 +51,36 @@ ul.task-list li input[type="checkbox"] {
     "search-submit-button-title": "Submit"
   }
 }</script>
+<style>
+
+      .quarto-title-block .quarto-title-banner h1,
+      .quarto-title-block .quarto-title-banner h2,
+      .quarto-title-block .quarto-title-banner h3,
+      .quarto-title-block .quarto-title-banner h4,
+      .quarto-title-block .quarto-title-banner h5,
+      .quarto-title-block .quarto-title-banner h6
+      {
+        color: #18332E;
+      }
+
+      .quarto-title-block .quarto-title-banner {
+        color: #18332E;
+background: #C8DED5;
+      }
+</style>
+<link rel="canonical" href="https://edugonalmo.netlify.app/posts/post-with-code/">
 
 
-<link rel="stylesheet" href="../../styles.css">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<meta property="og:title" content="Edu Gonzalo Almorox - Setting up an AWS environment on Mac">
+<meta property="og:description" content="">
+<meta property="og:image" content="https://edugonalmo.netlify.app/assets/social.png">
+<meta property="og:site-name" content="Edu Gonzalo Almorox">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:title" content="Edu Gonzalo Almorox - Setting up an AWS environment on Mac">
+<meta name="twitter:description" content="">
+<meta name="twitter:image" content="https://edugonalmo.netlify.app/assets/social.png">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed">
@@ -73,34 +91,33 @@ ul.task-list li input[type="checkbox"] {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container">
     <a class="navbar-brand" href="../../index.html">
-    <span class="navbar-title">Unknown data pleasures</span>
+    <span class="navbar-title">Edu Gonzalo Almorox</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
-    <a class="nav-link" href="../../about.html" rel="" target=""><i class="bi bi-person-circle" role="img" aria-label="website">
-</i> 
- <span class="menu-text">About me…</span></a>
+    <a class="nav-link" href="../../services.html" rel="" target="">
+ <span class="menu-text">Services</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/edugonzaloalmorox" rel="" target=""><i class="bi bi-github" role="img" aria-label="github">
-</i> 
- <span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../../work.html" rel="" target="">
+ <span class="menu-text">Selected work</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com/EdudinGonzalo" rel="" target=""><i class="bi bi-twitter" role="img" aria-label="twitter">
-</i> 
- <span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../../about.html" rel="" target="">
+ <span class="menu-text">About</span></a>
   </li>  
-  <li class="nav-item compact">
-    <a class="nav-link" href="https://www.linkedin.com/in/eduardo-gonzalo-almorox-phd-5b8b4955/" rel="" target=""><i class="bi bi-linkedin" role="img" aria-label="linkedin">
-</i> 
- <span class="menu-text"></span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../../insights.html" rel="" target="">
+ <span class="menu-text">Insights</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../contact.html" rel="" target="">
+ <span class="menu-text">Contact</span></a>
   </li>  
 </ul>
             <div class="quarto-navbar-tools">
@@ -135,7 +152,7 @@ ul.task-list li input[type="checkbox"] {
       <div>
       <div class="quarto-title-meta-heading">Published</div>
       <div class="quarto-title-meta-contents">
-        <p class="date">June 9, 2023</p>
+        <p class="date">9 June 2023</p>
       </div>
     </div>
     
@@ -472,6 +489,27 @@ window.document.addEventListener("DOMContentLoaded", function (event) {
 <script src="https://giscus.app/client.js" data-repo="edugonzaloalmorox/quarto-blog" data-repo-id="R_kgDOJskfmQ" data-category="General" data-category-id="DIC_kwDOJskfmc4CXFNh" data-mapping="title" data-reactions-enabled="1" data-emit-metadata="0" data-input-position="top" data-theme="light" data-lang="en" crossorigin="anonymous" async="">
 </script>
 </div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">Edu Gonzalo Almorox. AI and data intelligence consulting. Madrid, Spain.</div>   
+    <div class="nav-footer-center">
+      &nbsp;
+    </div>
+    <div class="nav-footer-right">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="mailto:eduardogonzaloalmorox@gmail.com">Email</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://www.linkedin.com/in/eduardo-gonzalo-almorox-phd-5b8b4955/">LinkedIn</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="https://github.com/edugonzaloalmorox">GitHub</a>
+  </li>  
+</ul>
+    </div>
+  </div>
+</footer>
 
 
 
