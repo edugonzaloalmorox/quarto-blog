@@ -5,4 +5,9 @@
 freeze: true
 
 # Enable banner style title blocks
-title-block-banner: true
+title-block-banner: "#EAF3EF"
+title-block-banner-color: "#18332E"
+
+comments:
+  giscus:
+    repo: edugonzaloalmorox/quarto-blog

@@ -1,0 +1,83 @@
+---
+pagetitle: "Services | Edu Gonzalo Almorox"
+description: "AI-powered data intelligence, enterprise knowledge systems, intelligent assistants and fractional AI engineering for pharma, healthcare and life sciences."
+page-layout: custom
+---
+
+```{=html}
+<main class="page" id="main">
+<div class="section page-head">
+<div class="intro">
+<h1>Services for teams that decide on evidence</h1>
+<p>Each engagement starts from a decision your team needs to make, and ends with something your team can use.</p>
+</div>
+</div>
+
+<nav class="jump" aria-label="Services on this page">
+<a href="#data-intelligence">Data intelligence</a>
+<a href="#knowledge-systems">Knowledge systems</a>
+<a href="#assistants">Assistants</a>
+<a href="#fractional">Fractional engineering</a>
+</nav>
+
+<div class="section split" id="data-intelligence">
+<div><h2>AI-powered data intelligence</h2><p>Market, clinical and operational data rarely arrive in one place or one format. Analysts spend their time reconciling sources, and the answer comes after the meeting.</p><p><a class="more" href="contact.html?topic=data-intelligence">Discuss this service <span class="go" aria-hidden="true">→</span></a></p></div>
+<div>
+<dl class="facts">
+<div><dt>What I do</dt><dd>Connect the sources, agree the definitions with your experts, and build a product that answers the questions your team asks most.</dd></div>
+<div><dt>You get</dt><dd>One place to ask, with every figure traceable to its source.</dd></div>
+<div><dt>Suits</dt><dd>Market intelligence, health economics and medical affairs teams.</dd></div>
+</dl>
+</div>
+</div>
+
+<div class="section split" id="knowledge-systems">
+<div><h2>Enterprise knowledge systems</h2><p>Years of reports, protocols and analyses are on file, but finding the right one depends on remembering that it exists.</p><p><a class="more" href="contact.html?topic=knowledge-systems">Discuss this service <span class="go" aria-hidden="true">→</span></a></p></div>
+<div>
+<dl class="facts">
+<div><dt>What I do</dt><dd>Organise internal documents and data so people can search by meaning, see the original passage and respect existing access rules.</dd></div>
+<div><dt>You get</dt><dd>Less repeated work, and knowledge that stays when people move on.</dd></div>
+<div><dt>Suits</dt><dd>Organisations with large document collections across teams or countries.</dd></div>
+</dl>
+</div>
+</div>
+
+<div class="section split" id="assistants">
+<div><h2>Intelligent assistants</h2><p>A general-purpose assistant will answer almost anything, including questions it should decline. Specialist work needs one that knows its limits.</p><p><a class="more" href="contact.html?topic=assistants">Discuss this service <span class="go" aria-hidden="true">→</span></a></p></div>
+<div>
+<dl class="facts">
+<div><dt>What I do</dt><dd>Build assistants for a defined task. They work from approved sources, cite them, and ask or abstain when the evidence is thin.</dd></div>
+<div><dt>You get</dt><dd>An assistant tested against real questions from your field, with its error rate known before launch.</dd></div>
+<div><dt>Suits</dt><dd>Teams that answer recurring, specialist questions.</dd></div>
+</dl>
+</div>
+</div>
+
+<div class="section split" id="fractional">
+<div><h2>Fractional AI engineering</h2><p>You have the data and the domain experts. What is missing is someone senior to choose an approach, build it and say when an idea is not worth pursuing.</p><p><a class="more" href="contact.html?topic=fractional">Discuss this service <span class="go" aria-hidden="true">→</span></a></p></div>
+<div>
+<dl class="facts">
+<div><dt>What I do</dt><dd>Join your team part-time to set technical direction, build alongside your people and review suppliers’ work.</dd></div>
+<div><dt>You get</dt><dd>Experienced AI engineering without a full-time hire.</dd></div>
+<div><dt>Suits</dt><dd>Companies starting with AI, or with a pilot that has stalled.</dd></div>
+</dl>
+</div>
+</div>
+
+<div class="section">
+<div class="intro"><h2>How a project runs</h2></div>
+<div class="grid-4">
+<div class="point"><span class="step">1</span><h3>Define the decision</h3><p>We agree who will use the result, what they need to decide and what a good answer looks like.</p></div>
+<div class="point"><span class="step">2</span><h3>Build a small version</h3><p>It uses your real data, so problems with access and quality appear early.</p></div>
+<div class="point"><span class="step">3</span><h3>Measure it</h3><p>We test against questions with known answers before extending it.</p></div>
+<div class="point"><span class="step">4</span><h3>Hand it over</h3><p>Your team receives the code, the documentation and the tests.</p></div>
+</div>
+</div>
+
+<div class="section section-alt cta">
+<h2>Not sure which of these you need?</h2>
+<p>Describe the problem, and I will suggest a sensible first step.</p>
+<div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
+</div>
+</main>
+```

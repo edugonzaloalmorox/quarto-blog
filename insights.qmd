@@ -1,0 +1,15 @@
+---
+title: "Insights"
+description: "Articles by Edu Gonzalo Almorox on data, machine learning and the engineering behind them."
+title-block-banner: "#EAF3EF"
+title-block-banner-color: "#18332E"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+html-math-method: plain # no maths here; Quarto would otherwise load polyfill.io
+---

@@ -1,29 +1,48 @@
 ---
-title: "About me..."
-comments: false
-image: profile.jpg
-about:
-  template: jolla
-  links:
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/EdudinGonzalo
-    - icon: linkedin
-      text: LinkedIn
-      href: https://www.linkedin.com/in/eduardo-gonzalo-almorox-phd-5b8b4955/
-    - icon: github
-      text: Github
-      href: https://github.com/edugonzaloalmorox
+pagetitle: "About | Edu Gonzalo Almorox"
+description: "Edu Gonzalo Almorox is an independent AI engineer with a background in pharmaceutical intelligence, healthcare and economics, based in Madrid."
+page-layout: custom
 ---
 
-## ... in a nutshell
+```{=html}
+<main class="page" id="main">
+<div class="section page-head">
+<div class="intro">
+<h1>An economist who builds AI products</h1>
+<p>I’m Edu Gonzalo Almorox. I help pharma, healthcare and life sciences teams turn scattered data into evidence they can act on.</p>
+</div>
+</div>
 
-I am Edu 👋 , welcome to my blog!
 
-I am an economist turned into data scientist with international and multicultural experience in analytics. Throughout my career in several industries, I have been passionate about deriving actionable insights from complex data to address business needs and drive meaningful impact.
+<div class="section split">
+<div><h2>Background</h2><p>I trained as an economist, completed a PhD and moved into data science, then AI engineering.</p><p>Economics taught me to ask what a number means before using it. Engineering taught me to build things that other people can run.</p></div>
+<div>
+<dl class="facts">
+<div><dt>Engineering</dt><dd>I design, build and evaluate complete AI products, from data collection to the interface people use.</dd></div>
+<div><dt>Pharma</dt><dd>I work on pharmaceutical intelligence, where information from many sources has to support a commercial or scientific decision.</dd></div>
+<div><dt>Healthcare</dt><dd>My projects include population health surveys and the quality of long-term care.</dd></div>
+<div><dt>Economics</dt><dd>I use experimental and quasi-experimental methods to separate what caused a change from what merely came with it.</dd></div>
+</dl>
+</div>
+</div>
 
-My areas of expertise involve the application of Machine Learning and (quasi) experimental methods. This blog aims to share reflections about these that may help others in their data journey. In short, a place where I can share different types of digital notes.
+<div class="section">
+<div class="intro"><h2>How I work</h2></div>
+<div class="grid-3">
+<div class="point"><h3>You work with me directly</h3><p>The person who discusses the problem with you is the person who builds the solution.</p></div>
+<div class="point"><h3>Uncertainty is stated</h3><p>If the data cannot support an answer, the product should say so, and so will I.</p></div>
+<div class="point"><h3>Simple where possible</h3><p>Sometimes a clear definition or a better query solves the problem, and AI is not needed.</p></div>
+</div>
+</div>
 
-In addition to munging with data, outside work I 🚴‍♂️, sometimes [for a while](https://www.northcape-tarifa.com/2022-tracking/), and 🏃‍♂️ in [weird places](http://www.saharamarathon.org/en/races/results-2015/). I also read and enjoy every kind of good music.
+<div class="section">
+<div class="intro"><h2>Away from work</h2><p>I am based in Madrid and work with international teams. I ride long distances, including <a href="https://www.northcape-tarifa.com/2022-tracking/">North Cape to Tarifa</a>, and write occasional <a href="insights.html">articles</a> on data and machine learning.</p></div>
+</div>
 
-Enjoy your stay and if you have comments or suggestions please do not hesitate to send me an email to [eduardogonzaloalmorox\@gmail.com](https://edugonzalmo.netlify.app/page/about/eduardogonzaloalmorox@gmail.com) or reach me out on [Twitter](https://twitter.com/EdudinGonzalo).
+<div class="section section-alt cta">
+<h2>Let’s talk about your project</h2>
+<p>You can also find me on <a href="https://www.linkedin.com/in/eduardo-gonzalo-almorox-phd-5b8b4955/">LinkedIn</a>.</p>
+<div class="actions"><a class="button" href="contact.html">Discuss your project</a></div>
+</div>
+</main>
+```

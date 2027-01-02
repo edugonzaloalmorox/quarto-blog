@@ -1,0 +1,39 @@
+---
+pagetitle: "Discuss your project | Edu Gonzalo Almorox"
+description: "Contact Edu Gonzalo Almorox about a data intelligence or AI project in pharma, healthcare or life sciences."
+page-layout: custom
+---
+
+```{=html}
+<main class="page" id="main">
+<div class="section page-head">
+<div class="intro">
+<h1>Discuss your project</h1>
+<p>Tell me about the decision you need to support and the data you have. I read every enquiry myself.</p>
+</div>
+</div>
+
+
+<div class="section split">
+<div><h2>Prefer email?</h2><p>Write to <a href="mailto:eduardogonzaloalmorox@gmail.com">eduardogonzaloalmorox@gmail.com</a>.</p><p>Please don’t send patient data or confidential documents at this stage.</p></div>
+<form class="enquiry" name="enquiry" method="POST" action="/thanks.html" data-netlify="true" netlify-honeypot="website">
+<input type="hidden" name="form-name" value="enquiry">
+<p hidden><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<fieldset><legend>What is it about? <span>(optional)</span></legend>
+<div class="choices">
+<label><input type="radio" name="topic" value="Data intelligence" data-topic="data-intelligence"><span>Data intelligence</span></label>
+<label><input type="radio" name="topic" value="Knowledge systems" data-topic="knowledge-systems"><span>Knowledge systems</span></label>
+<label><input type="radio" name="topic" value="Assistants" data-topic="assistants"><span>Assistants</span></label>
+<label><input type="radio" name="topic" value="Fractional engineering" data-topic="fractional"><span>Fractional engineering</span></label>
+<label><input type="radio" name="topic" value="Not sure yet" data-topic="unsure"><span>Not sure yet</span></label>
+</div></fieldset>
+<p><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required></p>
+<p><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required></p>
+<p><label for="organisation">Organisation <span>(optional)</span></label><input id="organisation" name="organisation" type="text" autocomplete="organization"></p>
+<p><label for="message">What would you like to solve?</label><textarea id="message" name="message" required></textarea></p>
+<button class="button" type="submit">Send enquiry</button>
+<p class="note">Your details are used only to reply to your enquiry. The form is processed by Netlify, which hosts this site. Email me to have your details deleted.</p>
+</form>
+</div>
+</main>
+```
